@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mateuszniewiadomski.github.io/sitemap.xml
